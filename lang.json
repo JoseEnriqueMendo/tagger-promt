@@ -1,0 +1,25 @@
+{
+  "lang": "es",
+  "en": {
+    "title": "Image → Prompt",
+    "subtitle": "Drop or paste an image to get a Stable Diffusion tag prompt.",
+    "image": "Image",
+    "prompt": "Prompt",
+    "placeholder": "Tags will appear here…",
+    "general": "General threshold",
+    "general_info": "Lower = more tags",
+    "character": "Character threshold",
+    "character_info": "Minimum confidence for character names"
+  },
+  "es": {
+    "title": "Imagen → Prompt",
+    "subtitle": "Suelta o pega una imagen para obtener un prompt de etiquetas para Stable Diffusion.",
+    "image": "Imagen",
+    "prompt": "Prompt",
+    "placeholder": "Las etiquetas aparecerán aquí…",
+    "general": "Umbral general",
+    "general_info": "Más bajo = más etiquetas",
+    "character": "Umbral de personajes",
+    "character_info": "Confianza mínima para nombres de personajes"
+  }
+}

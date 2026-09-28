@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+
+# Downloaded from Hugging Face (see README); model.onnx is over GitHub's 100 MB limit.
+model/
